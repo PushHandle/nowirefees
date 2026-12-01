@@ -448,6 +448,38 @@
       line-height: 1.5;
     }
 
+    /* Why NoWireFees Comparison */
+    .compare-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      margin-top: 28px;
+    }
+
+    .compare-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--accent);
+      border-radius: var(--radius);
+      padding: 26px 24px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .compare-card h3 {
+      font-size: 1.06rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.3;
+      margin-bottom: 10px;
+      color: var(--text);
+    }
+
+    .compare-card p {
+      font-size: 0.92rem;
+      color: var(--text-secondary);
+      line-height: 1.6;
+    }
+
     /* Pilot Offer Box */
     .pilot-box {
       background: var(--navy);
@@ -539,21 +571,52 @@
 
     footer {
       border-top: 1px solid var(--border);
-      padding: 32px 0;
+      padding: 40px 0;
       font-size: 0.84rem;
       color: var(--text-muted);
+      background: var(--bg-subtle);
     }
 
     .footer-inner {
       display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .footer-entity {
+      color: var(--text-secondary);
+      font-weight: 500;
+    }
+
+    .footer-legal {
+      font-size: 0.8rem;
+      line-height: 1.65;
+      color: var(--text-muted);
+      max-width: 920px;
+    }
+
+    .footer-links {
+      display: flex;
       flex-wrap: wrap;
-      justify-content: space-between;
-      gap: 12px;
       align-items: center;
+      gap: 8px;
+      font-size: 0.82rem;
+    }
+
+    .footer-links a {
+      color: var(--text-secondary);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .footer-links a:hover {
+      color: var(--text);
+      text-decoration: underline;
     }
 
     @media (max-width: 900px) {
-      .bullets {
+      .bullets,
+      .compare-grid {
         grid-template-columns: 1fr;
       }
       .steps {
@@ -591,7 +654,7 @@
       <div class="nav-right">
         <a class="nav-link" href="#bank-fees">Top 10 US Bank Wire Fees</a>
         <a class="nav-link" href="#how-it-works">How It Works</a>
-        
+        <a class="nav-link" href="#why-nowirefees">Built for B2B</a>
       </div>
     </div>
   </header>
@@ -806,6 +869,36 @@
       </div>
     </section>
 
+    <!-- Why NoWireFees -->
+    <section id="why-nowirefees">
+      <div class="container">
+        <div class="section-kicker">Why NoWireFees</div>
+        <h2 class="section-title">Built for B2B Payouts</h2>
+        <div class="compare-grid">
+          <article class="compare-card">
+            <h3>Keep Your Existing US Bank as the accounting source</h3>
+            <p>
+              Withdraw Airwallex and Wise deposit requirements to reconcile yet another balance. NoWireFees connects straight to your current US checking account via standard ACH.
+            </p>
+          </article>
+
+          <article class="compare-card">
+            <h3>Flat Monthly Pricing&mdash;Not a Per-Dollar or Per-Contractor Tax</h3>
+            <p>
+              Drop Deel&rsquo;s per contractor per month plan. Additionally, Wise, Airwallex, and Remitly take a percentage cut via transfer fees or unitemized FX markups on every payout.
+            </p>
+          </article>
+
+          <article class="compare-card">
+            <h3>Built for B2B Invoices&mdash;Not Remittance Transfers</h3>
+            <p>
+              Skip Remitly&rsquo;s corridor-by-corridor rate guessing and stop chasing overseas IBANs, CLABEs, and SWIFT codes. Enter <span class="mono-chip">{Amount + Email}</span>, and send.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <!-- Founding Pilot CTA -->
     <section>
       <div class="container">
@@ -856,8 +949,19 @@
 
   <footer>
     <div class="container footer-inner">
-      <span>© 2026 NoWireFees.com · Zero International Wire Fees for US Businesses</span>
-      <span>Exact-Amount Delivery Guarantee subject to OFAC/AML compliance · US LLCs &amp; C-Corps</span>
+      <p class="footer-entity">
+        &copy; 2026 NoWireFees.com &middot; Operated by Nickel Shine LLC (Oakland, California &middot; CA Business ID 202204211088)
+      </p>
+      <p class="footer-legal">
+        Nickel Shine LLC is a financial technology company, not a bank or a licensed money transmitter. Regulated payment processing, fiat-to-stablecoin conversion, funds custody, and money transmission services are provided by Bridge Building Inc. (NMLS #2450917) and its regulated banking and payout partners (&ldquo;Bridge&rdquo;). Identity verification (KYC/KYB) and sanctions screening are performed by Bridge and its third-party verification providers. Bank account linking is powered by Plaid Inc. Exact-Amount Delivery Guarantee is subject to OFAC/AML compliance and supported corridors.
+      </p>
+      <div class="footer-links">
+        <a href="terms.html">Terms of Service</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="privacy.html">Privacy Policy</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="mailto:info@nickelshine.com">Contact: info@nickelshine.com</a>
+      </div>
     </div>
   </footer>
 
