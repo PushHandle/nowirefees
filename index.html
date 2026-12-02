@@ -3,6 +3,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>NoWireFees — Zero International Wire Fees. Keep Your US Bank.</title>
+  <link rel="icon" type="image/png" href="images/logo-round.png" />
   <meta name="description" content="Zero international wire fees. Keep your US bank. Pay overseas recipients with just {Amount + Email} for a flat $49–$149/mo.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
@@ -76,23 +77,17 @@
       gap: 10px;
       text-decoration: none;
       color: var(--text);
-      font-weight: 800;
-      font-size: 1.05rem;
+      font-size: 1.0rem;
       letter-spacing: -0.02em;
+      font-family: 'Jet Brains', monospace;
     }
 
-    .brand-mark {
-      width: 30px;
-      height: 30px;
-      border-radius: 8px;
-      background: var(--navy);
-      color: #ffffff;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.85rem;
-      font-weight: 600;
+    .brand-logo {
+      width: 34px;
+      height: 34px;
+      object-fit: contain;
+      display: block;
+      flex-shrink: 0;
     }
 
     .nav-right {
@@ -137,6 +132,27 @@
       background: var(--accent-hover);
       transform: translateY(-1px);
       box-shadow: 0 6px 20px rgba(5, 150, 105, 0.34);
+    }
+
+    .btn-secondary-dark {
+      background: rgba(255, 255, 255, 0.08);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      padding: 14px 24px;
+      font-size: 1rem;
+    }
+
+    .btn-secondary-dark:hover {
+      background: rgba(255, 255, 255, 0.16);
+      border-color: rgba(255, 255, 255, 0.45);
+      transform: translateY(-1px);
+    }
+
+    .pilot-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
     }
 
     .btn-nav {
@@ -638,7 +654,8 @@
       .steps {
         grid-template-columns: 1fr;
       }
-      .btn-primary {
+      .btn-primary,
+      .btn-secondary-dark {
         width: 100%;
       }
     }
@@ -648,13 +665,14 @@
   <header>
     <div class="container nav">
       <a class="brand" href="#">
-        <span class="brand-mark">$0</span>
-        <span>NoWireFees.com</span>
+        <img class="brand-logo" src="images/logo-round.png" alt="NoWireFees logo" />
+        <span><strong>NoWireFees</strong></span>
       </a>
       <div class="nav-right">
         <a class="nav-link" href="#bank-fees">Top 10 US Bank Wire Fees</a>
         <a class="nav-link" href="#how-it-works">How It Works</a>
         <a class="nav-link" href="#why-nowirefees">Built for B2B</a>
+        <a class="nav-link" href="#pricing">Pricing</a>
       </div>
     </div>
   </header>
@@ -663,21 +681,19 @@
     <!-- Hero -->
     <section class="hero">
       <div class="container">
-        
 
-        <h1>Pay Internationally without Wire Fees, or Strings Attached. <br>
-           Flat $49–$149/mo.
+        <h1>Pay Internationally from your Bank without Wire Fees <br>
         </h1>
 
-        <p class="hero-sub">Use your existing bank account with zero wallet setup or management.
+        <p class="hero-sub">Use your existing bank account with zero wallet setup or management
         </p>
 
         <div class="hero-cta-wrap">
           <a class="btn btn-primary" href="https://calendly.com/nickelshine/30min" target="_blank" rel="noopener noreferrer">
-            Send payments →
+            Send Payments →
           </a>
           <span class="cta-note">
-             · 100% refundable · powered by Stripe & Plaid · Made in the USA
+             100% refundable · Powered by Stripe & Plaid · Made in the USA
           </span>
         </div>
 
@@ -701,7 +717,7 @@
 
           <article class="bullet-card">
             <div class="bullet-icon">3</div>
-            <h2>Optional Protected Release</h2>
+            <h2>Release Funds on Your Approval</h2>
             <p>
               Paying project-based agencies, studios, or overseas vendors? Hold disbursement until your approval.
             </p>
@@ -900,7 +916,7 @@
     </section>
 
     <!-- Founding Pilot CTA -->
-    <section>
+    <section id="pricing">
       <div class="container">
         <div class="pilot-box">
           <div>
@@ -911,9 +927,14 @@
               Mexico, Brazil, Colombia, the EU, UK, and beyond. Book a 15-minute Wire Fee Audit to verify your corridors
               and reserve a Flagship Account today!
             </p>
-            <a class="btn btn-primary" href="https://calendly.com/nickelshine/30min" target="_blank" rel="noopener noreferrer">
-              Get it now →
-            </a>
+            <div class="pilot-actions">
+              <a class="btn btn-primary" href="https://calendly.com/nickelshine/30min" target="_blank" rel="noopener noreferrer">
+                Get it now →
+              </a>
+              <a class="btn btn-secondary-dark" href="https://calendly.com/nickelshine/30min" target="_blank" rel="noopener noreferrer">
+                Free Trial
+              </a>
+            </div>
           </div>
 
           <div class="pilot-tiers">
