@@ -496,93 +496,167 @@
       line-height: 1.6;
     }
 
-    /* Pilot Offer Box */
-    .pilot-box {
+    /* Founding Annual Pricing Card */
+    .pricing-card {
+      max-width: 680px;
+      margin: 0 auto;
       background: var(--navy);
       color: #ffffff;
       border-radius: 18px;
-      padding: 48px 40px;
-      display: grid;
-      grid-template-columns: 1.25fr 0.95fr;
-      gap: 36px;
-      align-items: center;
+      padding: 44px 40px;
       box-shadow: var(--shadow-md);
+      border: 1px solid rgba(255, 255, 255, 0.08);
     }
 
-    .pilot-box .section-kicker {
+    .pricing-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(52, 211, 153, 0.14);
+      border: 1px solid rgba(52, 211, 153, 0.35);
       color: #34d399;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin-bottom: 18px;
     }
 
-    .pilot-box h2 {
-      font-size: clamp(1.5rem, 2.8vw, 2.05rem);
+    .pricing-plan-name {
+      font-size: clamp(1.55rem, 3vw, 2.05rem);
       font-weight: 800;
       letter-spacing: -0.025em;
       line-height: 1.2;
-      margin-bottom: 14px;
+      color: #ffffff;
+      margin-bottom: 16px;
     }
 
-    .pilot-box p {
-      color: #cbd5e1;
-      font-size: 0.98rem;
-      margin-bottom: 22px;
-    }
-
-    .pilot-tiers {
-      background: rgba(255, 255, 255, 0.06);
-      border: 1px solid rgba(255, 255, 255, 0.12);
-      border-radius: 12px;
-      padding: 22px;
-    }
-
-    .tier-row {
+    .pricing-price-row {
       display: flex;
-      justify-content: space-between;
+      flex-wrap: wrap;
       align-items: baseline;
-      padding: 12px 0;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      gap: 12px;
+      margin-bottom: 6px;
     }
 
-    .tier-row:first-child {
-      padding-top: 0;
-    }
-
-    .tier-row:last-child {
-      border-bottom: none;
-      padding-bottom: 0;
-    }
-
-    .tier-name {
-      font-weight: 700;
-      font-size: 0.98rem;
-    }
-
-    .tier-desc {
-      display: block;
-      font-size: 0.8rem;
-      color: #94a3b8;
-      font-weight: 400;
-    }
-
-    .tier-price {
+    .pricing-amount {
       font-family: 'JetBrains Mono', monospace;
-      font-weight: 700;
-      font-size: 1.1rem;
-      color: #34d399;
-      white-space: nowrap;
+      font-size: clamp(1.7rem, 3.2vw, 1.85rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      color: #ffffff;
+      line-height: 1.1;
     }
 
-    .tier-strike {
+    .pricing-amount-unit {
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: #cbd5e1;
+    }
+
+    .pricing-strike {
+      font-family: 'JetBrains Mono', monospace;
       text-decoration: line-through;
-      color: #64748b;
-      font-size: 0.82rem;
-      margin-right: 6px;
+      color: #94a3b8;
+      font-size: 1rem;
       font-weight: 500;
     }
 
-    .pilot-fine {
-      margin-top: 14px;
-      font-size: 0.82rem;
+    .pricing-subtext {
+      font-size: 0.9rem;
       color: #94a3b8;
+      margin-bottom: 24px;
+    }
+
+    .pricing-trial-box {
+      background: rgba(5, 150, 105, 0.14);
+      border: 1px solid rgba(52, 211, 153, 0.35);
+      border-radius: 12px;
+      padding: 16px 18px;
+      margin-bottom: 26px;
+    }
+
+    .pricing-trial-title {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: #34d399;
+      margin-bottom: 4px;
+    }
+
+    .pricing-trial-copy {
+      font-size: 0.9rem;
+      color: #e2e8f0;
+      line-height: 1.5;
+    }
+
+    .pricing-bullets {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 13px;
+      margin-bottom: 30px;
+    }
+
+    .pricing-bullets li {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      font-size: 0.95rem;
+      color: #e2e8f0;
+      line-height: 1.5;
+    }
+
+    .pricing-check {
+      flex-shrink: 0;
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background: rgba(52, 211, 153, 0.16);
+      color: #34d399;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.78rem;
+      font-weight: 800;
+      margin-top: 2px;
+    }
+
+    .pricing-code {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.88em;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      padding: 1px 7px;
+      border-radius: 6px;
+      color: #ffffff;
+      white-space: nowrap;
+    }
+
+    .pricing-cta-block {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .pricing-cta-block .btn-primary {
+      width: 100%;
+      padding: 16px 28px;
+      font-size: 1.05rem;
+    }
+
+    .pricing-secondary-link {
+      font-size: 0.9rem;
+      color: #cbd5e1;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .pricing-secondary-link:hover {
+      color: #ffffff;
+      text-decoration: underline;
     }
 
     footer {
@@ -638,9 +712,8 @@
       .steps {
         grid-template-columns: repeat(2, 1fr);
       }
-      .pilot-box {
-        grid-template-columns: 1fr;
-        padding: 34px 24px;
+      .pricing-card {
+        padding: 32px 24px;
       }
     }
 
@@ -829,7 +902,7 @@
                   <td class="bank-name">NoWireFees.com</td>
                   <td>
                     <span class="fee-good">$0 per payout</span>
-                    <span class="fee-sub">Flat $49–$149/mo subscription</span>
+                    <span class="fee-sub">Under flat subscription</span>
                   </td>
                   <td><span class="fee-good">$0 fees</span></td>
                   <td class="channel-note"><strong>Pay with ACH from your bank, we send worldwide with an exact-amount delivery guarantee.</strong></td>
@@ -909,53 +982,55 @@
       </div>
     </section>
 
-    <!-- Founding Pilot CTA -->
+    <!-- Pricing -->
     <section id="pricing">
       <div class="container">
-        <div class="pilot-box">
-          <div>
-            <div class="section-kicker">Limited time offer</div>
-            <h2>Lock In Pricing for 12 Months</h2>
-            <p>
-              Built for US LLCs and C-Corps sending 4+ international payouts per month to recipients in
-              Mexico, Brazil, Colombia, the EU, UK, and beyond. Book a 15-minute Wire Fee Audit to verify your corridors
-              and reserve a Flagship Account today!
+        <div class="pricing-card">
+          <div class="pricing-badge">Send 10+ Wires a Month?</div>
+          <h2 class="pricing-plan-name">Save $5K or more with an Annual Plan</h2>
+
+          <div class="pricing-trial-box">
+            <div class="pricing-trial-title">7-Day Free Trial Included</div>
+            <p class="pricing-trial-copy">
+              Try your first international payout for free. Cancel anytime during your 7-day trial.
             </p>
-            <div class="pilot-actions">
-              <a class="btn btn-primary" href="https://calendly.com/nickelshine/30min" target="_blank" rel="noopener noreferrer">
-                Get it now →
-              </a>
-              <a class="btn btn-secondary-dark" href="https://calendly.com/nickelshine/30min" target="_blank" rel="noopener noreferrer">
-                Free Trial
-              </a>
-            </div>
           </div>
 
-          <div class="pilot-tiers">
-            <div class="tier-row">
-              <div>
-                <span class="tier-name">Starter</span>
-                <span class="tier-desc">Locked for 12 months</span>
-              </div>
-              <div class="tier-price"><span class="tier-strike">$99</span>$49/mo</div>
-            </div>
-            <div class="tier-row">
-              <div>
-                <span class="tier-name">Growth</span>
-                <span class="tier-desc">Higher volume · locked for 12 months</span>
-              </div>
-              <div class="tier-price"><span class="tier-strike">$149</span>$99/mo</div>
-            </div>
-            <div class="tier-row">
-              <div>
-                <span class="tier-name">Reservation</span>
-                <span class="tier-desc">Credited to Month 1 or 1-Page Pilot LOI</span>
-              </div>
-              <div class="tier-price">$49 refundable</div>
-            </div>
-            <p class="pilot-fine">
-              Upfront US business KYB on compliant US payment rails so your corridors are pre-cleared before your first payout.
-            </p>
+          
+          <p class="pricing-amount">Then $150/month</p>
+          <div class="pricing-price-row">
+            <span class="pricing-subtext">$1,800 / year</span>
+            <span class="pricing-strike">$2,400/yr regular</span> 25% off for a limited-time!
+          </div>
+
+  
+
+          <ul class="pricing-bullets">
+            <li>
+              <span class="pricing-check" aria-hidden="true">&#10003;</span>
+              <span>Zero international wire fees &mdash; fund via ACH from your existing US bank</span>
+            </li>
+            <li>
+              <span class="pricing-check" aria-hidden="true">&#10003;</span>
+              <span>Send globally with just <span class="pricing-code">{Amount + Email}</span></span>
+            </li>
+            <li>
+              <span class="pricing-check" aria-hidden="true">&#10003;</span>
+              <span>Exact-amount delivered &mdash; or payment is refunded (subject to compliance)</em></span>
+            </li>
+            <li>
+              <span class="pricing-check" aria-hidden="true">&#10003;</span>
+              <span>Optional Protected Release on Approval</span>
+            </li>
+          </ul>
+
+          <div class="pricing-cta-block">
+            <a id="pricing-stripe-cta" class="btn btn-primary" href="{{STRIPE_ANNUAL_TRIAL_LINK}}" target="_blank" rel="noopener noreferrer">
+              Start 7-Day Free Trial
+            </a>
+            <a id="pricing-calendar-cta" class="pricing-secondary-link" href="https://calendly.com/nickelshine/30min" target="_blank" rel="noopener noreferrer">
+              Questions first? Book a 15-min call &rarr;
+            </a>
           </div>
         </div>
       </div>
@@ -981,4 +1056,18 @@
   </footer>
 
 
+  <script src="config.js"></script>
+  <script>
+    (function () {
+      var cfg = window.NOWIREFEE_CONFIG || {};
+      var stripeBtn = document.getElementById('pricing-stripe-cta');
+      var calLink = document.getElementById('pricing-calendar-cta');
+      if (stripeBtn && cfg.STRIPE_ANNUAL_TRIAL_LINK) {
+        stripeBtn.href = cfg.STRIPE_ANNUAL_TRIAL_LINK;
+      }
+      if (calLink && cfg.CALENDAR_URL) {
+        calLink.href = cfg.CALENDAR_URL;
+      }
+    })();
+  </script>
 </body></html>
